@@ -21,7 +21,7 @@ The canonical corpus contains **124 theorem declarations**:
 
 The root project is pinned to **Lean 4.22.0**.
 
-The root governance corpus remains at **124 theorem declarations** on Lean 4.22.0. The original 11/11 targeted mutations were reported killed before AO-MUT-001; the current review branch adds a twelfth gate-soundness mutant and upgrades the oracle. **Do not claim 12/12 until the pinned CI rerun and its witness ledger are inspected.** v0.4 keeps a separately verified one-theorem Mathlib track with **2/2 isolated mutations killed**. v0.5 adds a third, separate self-model research boundary with **9 theorem declarations** and **2/2 research mutations killed**.
+The root governance corpus remains at **124 theorem declarations** on Lean 4.22.0. The original 11/11 targeted mutations were reported killed before AO-MUT-001; AO-MUT-001 (merged in #24 on 2026-11-04) adds a twelfth gate-soundness mutant and upgrades the oracle. **Do not claim 12/12 until the pinned CI run on `main` after #24 and its witness ledger are inspected and recorded here.** v0.4 keeps a separately verified one-theorem Mathlib track with **2/2 isolated mutations killed**. v0.5 adds a third, separate self-model research boundary with **9 theorem declarations** and **2/2 research mutations killed**.
 
 ## AO-MUT-001 mutation-oracle boundary
 
