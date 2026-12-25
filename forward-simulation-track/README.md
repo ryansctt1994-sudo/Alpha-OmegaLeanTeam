@@ -1,7 +1,8 @@
 # AO-HISTORY named-step forward simulation candidate
 
 This is an isolated Lean **4.22.0** trust boundary for issue #20. The root
-governance inventory remains **124**, with its own build, audit, and 11 mutants.
+governance inventory remains **124**, with its own build, axiom audit, and
+fail-closed mutation oracle (AO-MUT-001, merged on main in #24).
 This track adds **12 new theorem declarations**; the byte-identical vendored
 13-theorem History module is a dependency, not 13 new results.
 
